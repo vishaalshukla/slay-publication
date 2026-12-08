@@ -4,465 +4,561 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>NEET Mentorship Program — EdusphereX</title>
+<meta name="description" content="Doctor-led NEET mentorship from EdusphereX: personalised study plans, weekly mentoring, doubt solving, mock-test analysis and parent updates." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
-*{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Jost',sans-serif;color:#10203f;background:#fff;}
-img{display:block;max-width:100%;}
-a{text-decoration:none;}
-
-/* HEADER */
-.site-header{background:rgba(253,250,244,.96);backdrop-filter:blur(10px);border-bottom:1px solid #e7ddc7;position:sticky;top:0;z-index:50;}
-.header-inner{max-width:1320px;margin:0 auto;padding:14px 5vw;display:flex;align-items:center;justify-content:space-between;}
-.brand{display:flex;align-items:center;gap:12px;}
-.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;}
-.brand-name{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:#10203f;}
-.brand-sub{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:#a8802f;font-weight:500;}
-.back-btn{background:#10203f;color:#fdfaf4;padding:11px 22px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:background .18s;}
-.back-btn:hover{background:#c9a24a;color:#fff;}
-
-/* HERO */
-.neet-hero{background:linear-gradient(120deg,#0a1228 0%,#0d2147 55%,#0a3060 100%);padding:80px 5vw;position:relative;overflow:hidden;}
-.neet-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(0,180,220,.12) 0%,transparent 65%);}
-.hero-inner{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative;z-index:1;}
-.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;}
-.hero-badge-pill{border:1px solid rgba(0,210,255,.4);border-radius:100px;padding:7px 18px;font-size:12px;color:rgba(255,255,255,.85);letter-spacing:.04em;}
-.hero-badge-pill span{color:#00d2ff;margin:0 8px;}
-.neet-hero h1{font-size:clamp(36px,5vw,62px);font-weight:800;color:#fff;line-height:1.1;margin-bottom:18px;}
-.neet-hero h1 em{color:#00d2ff;font-style:normal;}
-.hero-sub{font-size:18px;font-weight:600;color:rgba(255,255,255,.9);margin-bottom:14px;line-height:1.4;}
-.hero-desc{font-size:15px;line-height:1.75;color:rgba(255,255,255,.7);max-width:48ch;margin-bottom:32px;}
-.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:32px;}
-.btn-cyan{background:#00d2ff;color:#0a1228;padding:14px 28px;border-radius:100px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;transition:background .18s;}
-.btn-cyan:hover{background:#00b8e0;}
-.btn-outline-white{border:2px solid rgba(255,255,255,.5);color:#fff;padding:14px 28px;border-radius:100px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px;transition:all .18s;}
-.btn-outline-white:hover{background:rgba(255,255,255,.1);}
-.hero-trust{display:flex;flex-wrap:wrap;gap:24px;border-top:1px solid rgba(255,255,255,.15);padding-top:24px;}
-.trust-item{display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,.75);}
-.trust-item span{font-size:18px;}
-.hero-img-wrap{position:relative;}
-.hero-img-wrap img{border-radius:16px;width:100%;object-fit:cover;max-height:420px;}
-.dream-tag{position:absolute;top:24px;right:24px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:14px 18px;color:#fff;font-size:15px;font-weight:600;line-height:1.4;text-align:center;}
-.dream-tag span{display:block;font-size:22px;}
-
-/* WHY SECTION */
-.why-section{padding:96px 5vw;background:#f0f6ff;}
-.section-center{text-align:center;margin-bottom:56px;}
-.section-center h2{font-size:clamp(32px,4vw,50px);font-weight:800;color:#10203f;margin-bottom:12px;}
-.section-center h2 em{color:#1a6fd4;font-style:normal;}
-.section-center p{font-size:16px;color:#5a6478;max-width:52ch;margin:0 auto;}
-.why-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;}
-.why-card{background:#fff;border-radius:16px;padding:36px 28px;text-align:center;box-shadow:0 4px 24px rgba(26,111,212,.08);transition:transform .2s,box-shadow .2s;}
-.why-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(26,111,212,.14);}
-.why-icon{width:80px;height:80px;border-radius:50%;background:#e8f0fe;display:flex;align-items:center;justify-content:center;font-size:36px;margin:0 auto 20px;}
-.why-card h3{font-size:18px;font-weight:700;color:#1a6fd4;margin-bottom:10px;line-height:1.3;}
-.why-card .rule{width:32px;height:3px;background:#1a6fd4;margin:0 auto 14px;border-radius:2px;}
-.why-card p{font-size:14px;line-height:1.7;color:#5a6478;}
-
-/* MENTEE SECTION */
-.mentee-section{padding:96px 5vw;background:linear-gradient(135deg,#0d2147 0%,#0a3060 50%,#0d4080 100%);}
-.mentee-inner{max-width:1200px;margin:0 auto;}
-.mentee-head{margin-bottom:48px;}
-.mentee-head h2{font-size:clamp(30px,4vw,48px);font-weight:800;color:#fff;margin-bottom:10px;}
-.mentee-head h2 em{color:#00d2ff;font-style:normal;}
-.mentee-head p{font-size:16px;color:rgba(255,255,255,.7);}
-.mentee-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
-.mentee-item{display:flex;align-items:flex-start;gap:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:20px 22px;}
-.mentee-ico{width:44px;height:44px;border-radius:50%;background:#00d2ff;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none;}
-.mentee-item strong{display:block;font-size:15px;font-weight:700;color:#fff;margin-bottom:4px;}
-.mentee-item span{font-size:13px;color:rgba(255,255,255,.6);}
-
-/* JOURNEY SECTION */
-.journey-section{padding:96px 5vw;background:#fff;}
-.journey-inner{max-width:1200px;margin:0 auto;}
-.journey-inner h2{font-size:clamp(32px,4vw,52px);font-weight:800;color:#10203f;margin-bottom:8px;}
-.journey-inner h2 em{color:#1a6fd4;font-style:normal;}
-.journey-sub{font-size:16px;color:#5a6478;margin-bottom:56px;}
-.journey-steps{display:flex;align-items:flex-start;gap:0;overflow-x:auto;padding-bottom:16px;}
-.j-step{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:130px;flex:1;}
-.j-step-top{display:flex;align-items:center;width:100%;}
-.j-circle{width:72px;height:72px;border-radius:50%;background:#dbeafe;display:flex;align-items:center;justify-content:center;font-size:30px;flex:none;margin:0 auto;}
-.j-arrow{flex:1;height:2px;background:#bfdbfe;position:relative;top:0;}
-.j-arrow::after{content:'→';position:absolute;right:-8px;top:-11px;color:#1a6fd4;font-size:18px;}
-.j-step:last-child .j-arrow{display:none;}
-.j-step h3{font-size:13px;font-weight:700;color:#1a6fd4;margin:14px 0 6px;}
-.j-step p{font-size:12px;color:#5a6478;line-height:1.5;padding:0 8px;}
-
-/* PRICING */
-.pricing-section{padding:96px 5vw;background:#fff;}
-.pricing-inner{max-width:1000px;margin:0 auto;}
-.pricing-eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#1a6fd4;font-weight:700;margin-bottom:10px;}
-.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px;align-items:start;}
-.plan-card{border-radius:20px;padding:40px 36px;border:2px solid #e2e8f0;background:#fff;position:relative;transition:box-shadow .2s;}
-.plan-card:hover{box-shadow:0 12px 40px rgba(26,111,212,.1);}
-.plan-featured{background:linear-gradient(145deg,#0a1228,#0d3060);border-color:#00d2ff;box-shadow:0 16px 56px rgba(0,210,255,.18);}
-.plan-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#00d2ff;color:#0a1228;font-size:12px;font-weight:700;padding:6px 20px;border-radius:100px;white-space:nowrap;}
-.plan-tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#1a6fd4;font-weight:700;margin-bottom:8px;}
-.plan-header h3{font-size:22px;font-weight:800;color:#10203f;margin-bottom:16px;}
-.plan-featured .plan-header h3{color:#fff;}
-.plan-price{display:flex;align-items:baseline;gap:4px;margin-bottom:12px;}
-.currency{font-size:22px;font-weight:700;color:#10203f;}
-.amount{font-size:52px;font-weight:800;color:#10203f;line-height:1;}
-.period{font-size:15px;color:#5a6478;}
-.plan-featured .currency,.plan-featured .amount{color:#fff;}
-.plan-featured .period{color:rgba(255,255,255,.55);}
-.plan-tagline{font-size:14px;color:#5a6478;margin-bottom:28px;line-height:1.5;}
-.plan-features{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:32px;padding:0;}
-.plan-features li{display:flex;align-items:center;gap:12px;font-size:15px;color:#2d3748;}
-.plan-features-dark li{color:rgba(255,255,255,.85);}
-.check{width:24px;height:24px;border-radius:50%;background:#e8f0fe;color:#1a6fd4;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none;}
-.check-cyan{background:rgba(0,210,255,.15);color:#00d2ff;}
-.plan-btn{display:block;text-align:center;padding:16px;border-radius:100px;font-size:15px;font-weight:700;transition:all .18s;}
-.plan-btn-outline{border:2px solid #1a6fd4;color:#1a6fd4;}
-.plan-btn-outline:hover{background:#1a6fd4;color:#fff;}
-.plan-btn-cyan{background:#00d2ff;color:#0a1228;}
-.plan-btn-cyan:hover{background:#00b8e0;}
-.plan-note{text-align:center;font-size:12px;color:#9aa5b4;margin-top:12px;}
-.pricing-guarantee{display:flex;align-items:center;gap:16px;background:#f0f6ff;border:1px solid #bfdbfe;border-radius:12px;padding:20px 28px;margin-top:40px;}
-.pricing-guarantee span{font-size:28px;}
-.pricing-guarantee p{font-size:14px;color:#2d3748;line-height:1.6;}
-.pricing-guarantee strong{color:#1a6fd4;}
-@media(max-width:860px){.pricing-grid{grid-template-columns:1fr;}}
-
-/* CTA + FAQ */
-.cta-faq{padding:96px 5vw;background:#f0f6ff;}
-.cta-faq-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;}
-.cta-box{background:linear-gradient(135deg,#0a1228,#0d3060);border-radius:20px;padding:48px 40px;color:#fff;}
-.cta-box h2{font-size:clamp(26px,3vw,38px);font-weight:800;line-height:1.2;margin-bottom:14px;}
-.cta-box h2 em{color:#00d2ff;font-style:normal;}
-.cta-box p{font-size:15px;color:rgba(255,255,255,.7);margin-bottom:28px;line-height:1.7;}
-.cta-stats{display:flex;gap:24px;margin-top:32px;border-top:1px solid rgba(255,255,255,.15);padding-top:24px;flex-wrap:wrap;}
-.cta-stat{display:flex;align-items:center;gap:10px;}
-.cta-stat span{font-size:20px;}
-.cta-stat strong{display:block;font-size:16px;font-weight:700;color:#fff;}
-.cta-stat small{font-size:11px;color:rgba(255,255,255,.55);letter-spacing:.06em;}
-.faq-box h2{font-size:24px;font-weight:700;color:#10203f;margin-bottom:6px;}
-.faq-box .faq-link{font-size:13px;color:#1a6fd4;margin-bottom:28px;display:inline-block;}
-.faq-item{border-bottom:1px solid #e2e8f0;}
-.faq-item summary{padding:18px 0;font-size:15px;color:#10203f;font-weight:500;cursor:pointer;display:flex;justify-content:space-between;align-items:center;list-style:none;}
-.faq-item summary::-webkit-details-marker{display:none;}
-.faq-item summary::after{content:'+';font-size:20px;color:#1a6fd4;font-weight:300;}
-details[open] summary::after{content:'−';}
-.faq-item p{font-size:14px;line-height:1.75;color:#5a6478;padding-bottom:16px;}
-
-/* FINAL CTA */
-.final-cta{padding:96px 5vw;background:linear-gradient(120deg,#6a11cb,#2575fc);}
-.final-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
-.final-img img{border-radius:16px;width:100%;object-fit:cover;max-height:380px;}
-.final-content h2{font-size:clamp(28px,3.5vw,46px);font-weight:800;color:#fff;line-height:1.2;margin-bottom:18px;}
-.final-content h2 .s1{color:#00d2ff;}
-.final-content h2 .s2{color:#a78bfa;}
-.final-content p{font-size:15px;color:rgba(255,255,255,.8);line-height:1.75;margin-bottom:28px;}
-.final-features{display:flex;flex-direction:column;gap:14px;margin-bottom:32px;}
-.final-feat{display:flex;align-items:center;gap:14px;font-size:15px;color:#fff;font-weight:500;}
-.final-feat-ico{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex:none;}
-.btn-white{background:#fff;color:#10203f;padding:16px 32px;border-radius:100px;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:8px;transition:background .18s;}
-.btn-white:hover{background:#f0f0f0;}
-.final-note{font-size:12px;color:rgba(255,255,255,.55);margin-top:12px;}
-
-/* FOOTER */
-.neet-footer{background:#10203f;padding:28px 5vw;text-align:center;}
-.neet-footer p{font-size:13px;color:rgba(255,255,255,.45);}
-.neet-footer a{color:#c9a24a;}
-
-@media(max-width:860px){
-  .hero-inner,.cta-faq-inner,.final-inner{grid-template-columns:1fr;}
-  .hero-img-wrap{display:none;}
-  .mentee-grid{grid-template-columns:1fr;}
-  .journey-steps{gap:0;}
+:root{
+  --ink:#08173d;--body:#47557a;--navy:#06143a;--blue:#1466e8;--cyan:#14c4ff;
+  --amber:#ffc53d;--tint:#eef5ff;--line:#dbe6f7;
+  --shadow:0 18px 50px -18px rgba(13,55,130,.28);
 }
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+section[id]{scroll-margin-top:84px;}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:19px;line-height:1.65;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img{display:block;max-width:100%;}
+a{text-decoration:none;color:inherit;}
+h1,h2,h3{color:var(--ink);line-height:1.15;letter-spacing:-.02em;}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px;}
+.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;}
+.hand{font-family:'Caveat',cursive;font-weight:700;}
+
+/* header */
+.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px;}
+.brand{display:flex;align-items:center;gap:12px;font-size:27px;font-weight:800;color:var(--ink);letter-spacing:-.02em;}
+.brand img{width:56px;height:56px;border-radius:50%;object-fit:cover;}
+.brand b{color:var(--blue);}
+.nav{display:flex;gap:34px;font-size:17px;font-weight:600;color:var(--ink);}
+.nav a:hover{color:var(--blue);}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:19px 34px;border-radius:100px;font-size:18px;font-weight:700;border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;}
+.btn:hover{transform:translateY(-3px);}
+.btn-primary{background:linear-gradient(100deg,#14c4ff,#1b82ff);color:#fff;box-shadow:0 14px 34px -10px rgba(20,150,255,.7);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.btn-white{background:#fff;color:var(--ink);box-shadow:var(--shadow);}
+.btn-small{padding:13px 24px;font-size:16px;white-space:nowrap;}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 12% 15%,rgba(20,102,232,.45),transparent 45%),radial-gradient(circle at 45% 100%,rgba(20,196,255,.22),transparent 40%);}
+.hero-photo{position:absolute;top:0;right:0;bottom:0;width:56%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%);}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%;}
+.hero .wrap{position:relative;z-index:1;min-height:700px;display:flex;align-items:center;padding-top:48px;padding-bottom:56px;}
+.hero-copy{max-width:660px;}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.07);border-radius:100px;padding:10px 22px;font-size:16px;font-weight:600;margin-bottom:22px;}
+.pill .icon{color:var(--amber);}
+.hero h1{color:#fff;font-size:clamp(46px,5.2vw,76px);font-weight:800;line-height:1.05;margin-bottom:20px;}
+.hero h1 em{font-style:normal;color:var(--cyan);}
+.hero-sub{font-size:clamp(21px,2.1vw,27px);font-weight:700;line-height:1.35;margin-bottom:18px;}
+.hero-desc{font-size:20px;color:rgba(255,255,255,.82);max-width:32em;margin-bottom:30px;}
+.btn-row{display:flex;flex-wrap:wrap;gap:16px;}
+.trust{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:32px;font-size:17px;font-weight:600;}
+.trust span{display:flex;align-items:center;gap:10px;}
+.trust .icon{color:var(--amber);width:26px;height:26px;}
+
+/* subject ribbon */
+.ribbon{background:linear-gradient(90deg,#1466e8,#14c4ff);color:#fff;font-weight:800;font-size:22px;}
+.ribbon .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;gap:10px 28px;padding-top:22px;padding-bottom:22px;}
+.ribbon span{display:flex;align-items:center;gap:12px;}
+
+/* section shell */
+.section{padding:108px 0;}
+.tinted{background:var(--tint);}
+.head{text-align:center;max-width:780px;margin:0 auto 62px;}
+.eyebrow{display:inline-block;font-size:14px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);background:#e0edff;padding:7px 18px;border-radius:100px;margin-bottom:18px;}
+.head h2,.split h2{font-size:clamp(36px,4.6vw,58px);font-weight:800;margin-bottom:16px;}
+h2 em{font-style:normal;color:var(--blue);}
+.head p{font-size:21px;}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:26px;}
+.why-card{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:26px;padding:38px 32px;box-shadow:var(--shadow);transition:transform .22s;}
+.why-card:nth-child(n+4){grid-column:span 3;}
+.why-card:hover{transform:translateY(-8px);}
+.badge{width:72px;height:72px;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#fff;margin-bottom:24px;background:linear-gradient(135deg,var(--c1),var(--c2));}
+.badge .icon{width:36px;height:36px;}
+.why-card h3{font-size:25px;font-weight:800;margin-bottom:12px;}
+.why-card p{font-size:18px;}
+.blue{--c1:#1466e8;--c2:#14c4ff;}
+.violet{--c1:#6a3df0;--c2:#a678ff;}
+.green{--c1:#0a9e6e;--c2:#34d8a0;}
+.orange{--c1:#f2711c;--c2:#ffb03a;}
+.pink{--c1:#e0336f;--c2:#ff7aa2;}
+
+/* split rows */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
+.split + .split{margin-top:104px;}
+.split.flip .shot{order:2;}
+.split p{font-size:20px;}
+.shot{position:relative;}
+.shot > img{width:100%;border-radius:28px;box-shadow:var(--shadow);}
+.float{position:absolute;bottom:-26px;right:24px;background:#fff;border-radius:18px;box-shadow:0 18px 44px -12px rgba(8,23,61,.35);padding:16px 22px;display:flex;align-items:center;gap:14px;font-weight:700;color:var(--ink);font-size:17px;line-height:1.35;}
+.float .badge{width:48px;height:48px;border-radius:14px;margin:0;}
+.float .badge .icon{width:26px;height:26px;}
+.ticks{list-style:none;margin-top:28px;display:grid;gap:16px;}
+.ticks li{display:flex;align-items:center;gap:14px;font-size:20px;font-weight:600;color:var(--ink);}
+.ticks .icon{width:30px;height:30px;padding:6px;border-radius:50%;background:var(--blue);color:#fff;stroke-width:3;}
+
+/* mentor */
+.mentor{background:linear-gradient(130deg,#06143a,#0c2d6e);color:#fff;}
+.mentor .split{grid-template-columns:460px 1fr;}
+.mentor h2{color:#fff;}
+.mentor h2 em{color:var(--cyan);}
+.mentor .eyebrow{background:rgba(255,255,255,.12);color:var(--cyan);}
+.mentor .shot > img{border:6px solid rgba(255,255,255,.14);}
+.cred{display:inline-flex;align-items:center;gap:12px;background:var(--amber);color:var(--ink);font-weight:800;font-size:19px;padding:12px 24px;border-radius:100px;margin:6px 0 26px;}
+.mentor p{color:rgba(255,255,255,.84);max-width:34em;margin-bottom:30px;}
+.motto{font-size:44px;color:var(--cyan);margin-bottom:30px;line-height:1.1;}
+
+/* mentee list */
+.get-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.get{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 26px;transition:transform .2s,box-shadow .2s,border-color .2s;}
+.get:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--cyan);}
+.get .badge{width:58px;height:58px;border-radius:16px;margin-bottom:18px;}
+.get .badge .icon{width:29px;height:29px;}
+.get h3{font-size:20px;font-weight:800;margin-bottom:8px;}
+.get p{font-size:16.5px;line-height:1.55;}
+
+/* journey */
+.journey{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step;}
+.journey li{counter-increment:step;position:relative;background:#fff;border-radius:22px;padding:30px 26px;border-top:6px solid var(--blue);box-shadow:var(--shadow);}
+.journey li::before{content:'0' counter(step);display:block;font-size:46px;font-weight:800;line-height:1;margin-bottom:14px;color:var(--cyan);}
+.journey h3{font-size:21px;font-weight:800;margin-bottom:6px;}
+.journey p{font-size:17px;}
+.journey li.goal{background:linear-gradient(135deg,#1466e8,#14c4ff);border-color:var(--amber);color:#fff;display:flex;flex-direction:column;justify-content:center;}
+.journey li.goal::before{content:none;}
+.journey li.goal h3{color:#fff;font-size:44px;}
+
+/* success banner */
+.banner{position:relative;margin-top:62px;border-radius:30px;overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:1.25fr 1fr;background:var(--navy);}
+.banner img{width:100%;height:100%;object-fit:cover;min-height:340px;}
+.banner div{padding:48px;display:flex;flex-direction:column;justify-content:center;color:#fff;}
+.banner h3{color:#fff;font-size:clamp(30px,3.4vw,42px);font-weight:800;margin-bottom:16px;}
+.banner p{color:rgba(255,255,255,.82);}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:1040px;margin:0 auto;}
+.plan{position:relative;background:#fff;border:2px solid var(--line);border-radius:30px;padding:48px 42px;box-shadow:var(--shadow);display:flex;flex-direction:column;}
+.plan.featured{background:linear-gradient(160deg,#06143a,#0d347c);border-color:var(--cyan);color:#fff;box-shadow:0 30px 70px -20px rgba(20,150,255,.55);}
+.ribbon-tag{position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:var(--amber);color:var(--ink);font-weight:800;font-size:15px;padding:8px 24px;border-radius:100px;white-space:nowrap;}
+.plan h3{font-size:29px;font-weight:800;margin-bottom:10px;}
+.featured h3,.featured .price{color:#fff;}
+.price{font-size:clamp(60px,7vw,76px);font-weight:800;color:var(--ink);line-height:1.1;letter-spacing:-.04em;margin:14px 0 6px;}
+.price small{font-size:34px;vertical-align:top;margin-right:4px;line-height:1.9;}
+.plan ul{list-style:none;display:grid;gap:15px;margin:28px 0 36px;padding-top:28px;border-top:1px solid var(--line);}
+.featured ul{border-color:rgba(255,255,255,.18);}
+.plan li{display:flex;align-items:center;gap:14px;font-size:18px;font-weight:500;}
+.plan li .icon{width:26px;height:26px;padding:5px;border-radius:50%;background:#e0edff;color:var(--blue);stroke-width:3.5;}
+.featured li .icon{background:var(--cyan);color:var(--navy);}
+.plan .btn{margin-top:auto;}
+.btn-outline{border-color:var(--blue);color:var(--blue);}
+.btn-outline:hover{background:var(--blue);color:#fff;}
+.note{text-align:center;font-size:14.5px;margin-top:14px;opacity:.7;}
+.guarantee{max-width:1040px;margin:36px auto 0;display:flex;align-items:center;gap:20px;background:#fff8e6;border:2px dashed var(--amber);border-radius:20px;padding:24px 30px;color:var(--ink);}
+.guarantee .icon{width:46px;height:46px;color:#e69b00;}
+
+/* counselling + faq */
+.cta-faq{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start;}
+.cta-box{background:linear-gradient(150deg,#06143a,#0d3a8a);border-radius:30px;padding:48px 42px;color:#fff;}
+.cta-box h2{color:#fff;font-size:clamp(30px,3.4vw,42px);font-weight:800;margin-bottom:18px;}
+.cta-box h2 em{color:var(--cyan);}
+.cta-box p{color:rgba(255,255,255,.82);margin-bottom:30px;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px;padding-top:30px;border-top:1px solid rgba(255,255,255,.18);}
+.stats strong{display:block;font-size:34px;font-weight:800;color:var(--amber);line-height:1.2;}
+.stats span{font-size:14px;color:rgba(255,255,255,.7);}
+.faq h2{font-size:clamp(28px,3vw,38px);font-weight:800;margin-bottom:22px;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:14px;padding:0 24px;}
+.faq details[open]{border-color:var(--blue);box-shadow:var(--shadow);}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;cursor:pointer;padding:21px 0;font-size:19px;font-weight:700;color:var(--ink);line-height:1.4;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:'+';font-size:30px;font-weight:500;color:var(--blue);line-height:1;}
+.faq details[open] summary::after{content:'−';}
+.faq details p{font-size:17.5px;padding-bottom:22px;}
+.faq-link{display:inline-block;margin-top:8px;font-weight:700;color:var(--blue);}
+
+/* final */
+.final{position:relative;background:var(--navy);color:#fff;overflow:hidden;}
+.final .split{padding-top:90px;padding-bottom:90px;}
+.final h2{color:#fff;}
+.final h2 em{color:var(--cyan);}
+.final p{color:rgba(255,255,255,.82);margin-bottom:32px;}
+
+footer{background:#030c24;color:rgba(255,255,255,.6);text-align:center;font-size:16px;padding:30px 24px;}
+footer a{color:var(--cyan);font-weight:600;}
+
+@media(max-width:1040px){
+  .nav{display:none;}
+  .get-grid,.journey{grid-template-columns:repeat(2,1fr);}
+  .split,.mentor .split{grid-template-columns:1fr;gap:56px;}
+  .split.flip .shot{order:0;}
+  .mentor .shot{max-width:460px;width:100%;margin:0 auto;}
+  .cta-faq,.banner{grid-template-columns:1fr;}
+  .hero-photo{position:relative;width:100%;height:auto;order:-1;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 30%);mask-image:linear-gradient(0deg,transparent 0,#000 30%);}
+  .hero-photo img{height:auto;aspect-ratio:4/3;}
+  .hero{display:flex;flex-direction:column;}
+  .hero .wrap{min-height:0;width:100%;padding-top:20px;padding-bottom:56px;}
+}
+@media(max-width:720px){
+  body{font-size:17.5px;}
+  .section{padding:76px 0;}
+  .header .wrap{height:76px;gap:10px;padding:0 16px;}
+  .brand{font-size:19px;gap:8px;}
+  .brand img{width:38px;height:38px;}
+  .btn-small{padding:9px 13px;font-size:13.5px;}
+  .btn:not(.btn-small){font-size:16px;padding:16px 20px;}
+  .why-grid,.plans,.get-grid,.journey{grid-template-columns:1fr;}
+  .why-card,.why-card:nth-child(n+4){grid-column:auto;}
+  .btn-row .btn,.cta-box .btn{width:100%;}
+  .btn{text-align:center;}
+  .plan,.cta-box,.banner div{padding:38px 26px;}
+  .float{right:12px;left:12px;justify-content:center;}
+  .stats{grid-template-columns:1fr;}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;}}
 </style>
 </head>
 <body>
 
-<header class="site-header">
-  <div class="header-inner">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0zM7 6H4v1a4 4 0 0 0 3 4M17 6h3v1a4 4 0 0 1-3 4"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 4.5a4 4 0 0 1 0 7M18 14.5a7 7 0 0 1 4 6.5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1 6.3-5.5-3-5.5 3 1-6.3L3 9.7l6.2-.9z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-5 4 3 5-7"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V5c-4 0-7 0-9 2zM12 7v14"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S3 14.500 3 8.500A4.500 4.500 0 0 1 12 6a4.500 4.500 0 0 1 9 2.500C21 14.500 12 20 12 20z"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 11h6M9 15h4"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-5l2 2M20 3v5h-5M20 13a8 8 0 0 1-14 5l-2-2M4 21v-5h5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5zM9 10h8M9 14h5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 1-5L16 4l4 4L9 19zM13 7l4 4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3.500 8.500 8 10 4.500-1.500 8-5 8-10V6zM8.500 12l2.500 2.500 4.500-5"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></symbol>
+</svg>
+
+<header class="header">
+  <div class="wrap">
     <a class="brand" href="index.html">
-      <img src="assets/logo.png" alt="EdusphereX" />
-      <span>
-        <span class="brand-name">EdusphereX</span><br/>
-        <span class="brand-sub"></span>
-      </span>
+      <img src="assets/neet/logo.jpg" alt="" />
+      <span>Eduspher<b>eX</b></span>
     </a>
-    <a class="back-btn" href="index.html">← Back to Home</a>
+    <nav class="nav">
+      <a href="#why">Why Us</a>
+      <a href="#mentor">Mentor</a>
+      <a href="#journey">Journey</a>
+      <a href="#plans">Plans</a>
+      <a href="#contact">FAQ</a>
+      <a href="index.html">Main Site</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="https://wa.me/917905551271">Free Counselling</a>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="neet-hero">
-  <div class="hero-inner">
-    <div>
-      <div class="hero-badges">
-        <span class="hero-badge-pill">Doctor-Led Guidance <span>|</span> Personalized Support <span>|</span> Better Results</span>
-      </div>
+<section class="hero">
+  <div class="hero-photo">
+    <img src="assets/neet/hero.jpg" alt="Mentor and student studying together" />
+  </div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="pill"><svg class="icon"><use href="#i-trophy"/></svg>Doctor-Led Guidance · Focused on Your NEET Dream</span>
       <h1><em>NEET</em> Mentorship Program</h1>
-      <p class="hero-sub">Learn from Doctors. Prepare with Direction.<br/>Perform with Confidence.</p>
-      <p class="hero-desc">Get personalized mentorship from experienced doctors who understand the NEET journey and are committed to your success. Every student deserves the right guidance — not just more study hours.</p>
-      <div class="hero-btns">
-        <a class="btn-cyan" href="#contact">&#128197; Book a Free Counselling Session &rarr;</a>
-        <a class="btn-outline-white" href="#why">Explore Mentorship Plans &rarr;</a>
+      <p class="hero-sub">Learn from Doctors. Prepare with Direction. Perform with Confidence.</p>
+      <p class="hero-desc">Personalised mentorship, strategic study plans and continuous guidance from doctors who have walked the NEET journey. You are never alone in yours.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#contact">Book a Free Counselling Session <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#plans">Explore Mentorship Plans</a>
       </div>
-      <div class="hero-trust">
-        <span class="trust-item"><span>&#128104;&#8205;&#9877;</span> Expert Doctors</span>
-        <span class="trust-item"><span>&#128203;</span> Personalized Plans</span>
-        <span class="trust-item"><span>&#128737;</span> Proven Results</span>
+      <div class="trust">
+        <span><svg class="icon"><use href="#i-users"/></svg>Expert Doctors</span>
+        <span><svg class="icon"><use href="#i-chart"/></svg>Personalized Plans</span>
+        <span><svg class="icon"><use href="#i-star"/></svg>Proven Results</span>
       </div>
-    </div>
-    <div class="hero-img-wrap">
-      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80" alt="Doctor mentoring NEET student" />
-      <div class="dream-tag"><span>&#10084;&#65039;</span>Your Dream<br/>is Valid</div>
     </div>
   </div>
 </section>
 
-<!-- WHY NEET MENTORSHIP -->
-<section class="why-section" id="why">
-  <div class="section-center">
-    <h2>Why <em>NEET</em> Mentorship?</h2>
-    <p>Because the right guidance makes all the difference.</p>
+<div class="ribbon">
+  <div class="wrap">
+    <span><svg class="icon"><use href="#i-target"/></svg>Physics</span>
+    <span><svg class="icon"><use href="#i-pulse"/></svg>Chemistry</span>
+    <span><svg class="icon"><use href="#i-heart"/></svg>Biology</span>
+    <span class="hand">Dream Big, Crack NEET!</span>
   </div>
-  <div class="why-grid">
-    <div class="why-card">
-      <div class="why-icon">&#127919;</div>
-      <h3>Personalized Study Strategy</h3>
-      <div class="rule"></div>
-      <p>A custom plan based on your strengths, weaknesses and goals. No two students are the same — your plan shouldn't be either.</p>
+</div>
+
+<section class="section tinted" id="why">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">The difference</span>
+      <h2>Why <em>NEET</em> Mentorship?</h2>
+      <p>Because the right guidance makes all the difference.</p>
     </div>
-    <div class="why-card">
-      <div class="why-icon">&#128104;&#8205;&#9877;</div>
-      <h3>Guidance from Doctors</h3>
-      <div class="rule"></div>
-      <p>Learn from experienced doctors who understand the real medical journey — from NEET prep to MBBS and beyond.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-icon">&#128218;</div>
-      <h3>Subject-wise Preparation</h3>
-      <div class="rule"></div>
-      <p>Focused guidance for Physics, Chemistry &amp; Biology. Master each subject with targeted strategies and expert tips.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-icon">&#128201;</div>
-      <h3>Regular Progress Tracking</h3>
-      <div class="rule"></div>
-      <p>Stay on track with performance analysis and feedback. Know exactly where you stand and what to improve next.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="badge blue"><svg class="icon"><use href="#i-target"/></svg></div>
+        <h3>Personalized Study Strategy</h3>
+        <p>A custom plan based on your strengths, weaknesses and goals. No two students are the same.</p>
+      </div>
+      <div class="why-card">
+        <div class="badge violet"><svg class="icon"><use href="#i-cap"/></svg></div>
+        <h3>Guidance from Doctors</h3>
+        <p>Learn from doctors who understand the real medical journey, from NEET prep to MBBS and beyond.</p>
+      </div>
+      <div class="why-card">
+        <div class="badge green"><svg class="icon"><use href="#i-book"/></svg></div>
+        <h3>Subject-wise Preparation</h3>
+        <p>Focused guidance for Physics, Chemistry and Biology, with targeted strategies for each.</p>
+      </div>
+      <div class="why-card">
+        <div class="badge orange"><svg class="icon"><use href="#i-chart"/></svg></div>
+        <h3>Regular Progress Tracking</h3>
+        <p>Performance analysis and feedback, so you know exactly where you stand and what to improve next.</p>
+      </div>
+      <div class="why-card">
+        <div class="badge pink"><svg class="icon"><use href="#i-heart"/></svg></div>
+        <h3>Complete Support</h3>
+        <p>From study plans to doubt solving, we are with you at every step.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- WHAT YOU GET AS A MENTEE -->
-<section class="mentee-section">
-  <div class="mentee-inner">
-    <div class="mentee-head">
+<section class="section mentor" id="mentor">
+  <div class="wrap split">
+    <div class="shot">
+      <img src="assets/neet/mentor.jpg" alt="Dr. Deepanshu Srivastava" />
+    </div>
+    <div>
+      <span class="eyebrow">Meet your mentor</span>
+      <h2>Dr. Deepanshu <em>Srivastava</em></h2>
+      <span class="cred"><svg class="icon"><use href="#i-cap"/></svg>MBBS, IMS BHU</span>
+      <div class="motto hand">Mentorship Beyond Coaching</div>
+      <p>Get the right guidance from someone who understands the medical journey. One session can change your entire preparation approach.</p>
+      <a class="btn btn-primary" href="https://wa.me/917905551271">Talk to a Mentor <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Inside the program</span>
+      <h2>Mentorship you can <em>actually feel</em></h2>
+    </div>
+
+    <div class="split">
+      <div class="shot">
+        <img src="assets/neet/weekly-session.jpg" alt="Online weekly mentorship session" loading="lazy" />
+        <div class="float"><span class="badge blue"><svg class="icon"><use href="#i-users"/></svg></span>1-to-1 / Group sessions</div>
+      </div>
+      <div>
+        <h2>Weekly <em>Mentorship</em> Sessions</h2>
+        <p>Regular sessions with doctors to plan your week, clear doubts and keep you on course.</p>
+        <ul class="ticks">
+          <li><svg class="icon"><use href="#i-check"/></svg>Personalized study plan</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Doubt-solving sessions</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Time-management guidance</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split flip">
+      <div class="shot">
+        <img src="assets/neet/progress.jpg" alt="Mentor reviewing a student's progress chart" loading="lazy" />
+        <div class="float"><span class="badge green"><svg class="icon"><use href="#i-chart"/></svg></span>Weekly performance reports</div>
+      </div>
+      <div>
+        <h2>Track Your <em>Progress</em></h2>
+        <p>Every mock test becomes a plan: what went well, what slipped and what to revise next.</p>
+        <ul class="ticks">
+          <li><svg class="icon"><use href="#i-check"/></svg>Mock-test analysis</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Weak-chapter focus</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Personal feedback</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="shot">
+        <img src="assets/neet/parents.jpg" alt="Mentor meeting with parents" loading="lazy" />
+        <div class="float"><span class="badge orange"><svg class="icon"><use href="#i-heart"/></svg></span>Parents stay informed</div>
+      </div>
+      <div>
+        <h2>Parent Support &amp; <em>Updates</em></h2>
+        <p>Preparation is a family effort. Parents get clear, regular updates on how their child is doing.</p>
+        <ul class="ticks">
+          <li><svg class="icon"><use href="#i-check"/></svg>Parent progress updates</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Parent counselling sessions</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Monthly review calls</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tinted">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Everything included</span>
       <h2>What You Get as a <em>Mentee</em></h2>
       <p>More than just study. It's a complete support system.</p>
     </div>
-    <div class="mentee-grid">
-      <div class="mentee-item">
-        <div class="mentee-ico">&#128203;</div>
-        <div><strong>Personalized study plan</strong><span>Based on your goals &amp; level</span></div>
-      </div>
-      <div class="mentee-item">
-        <div class="mentee-ico">&#127919;</div>
-        <div><strong>Revision strategy</strong><span>Focused &amp; smart revision</span></div>
-      </div>
-      <div class="mentee-item">
-        <div class="mentee-ico">&#128101;</div>
-        <div><strong>Weekly 1-to-1 / Group mentoring</strong><span>Regular sessions with doctors</span></div>
-      </div>
-      <div class="mentee-item">
-        <div class="mentee-ico">&#9200;</div>
-        <div><strong>Time-management guidance</strong><span>Plan better, study smarter</span></div>
-      </div>
-      <div class="mentee-item">
-        <div class="mentee-ico">&#10067;</div>
-        <div><strong>Doubt-solving sessions</strong><span>Get answers, not just doubts</span></div>
-      </div>
-      <div class="mentee-item">
-        <div class="mentee-ico">&#128196;</div>
-        <div><strong>Exam-oriented preparation</strong><span>Question practice &amp; strategy</span></div>
-      </div>
-      <div class="mentee-item">
-        <div class="mentee-ico">&#128202;</div>
-        <div><strong>Mock-test analysis</strong><span>Detailed performance review</span></div>
-      </div>
-      <div class="mentee-item">
-        <div class="mentee-ico">&#128106;</div>
-        <div><strong>Parent progress updates</strong><span>Stay informed, always</span></div>
+    <div class="get-grid">
+      <div class="get"><div class="badge blue"><svg class="icon"><use href="#i-plan"/></svg></div><h3>Personalized study plan</h3><p>Based on your goals and level</p></div>
+      <div class="get"><div class="badge violet"><svg class="icon"><use href="#i-repeat"/></svg></div><h3>Revision strategy</h3><p>Focused and smart revision</p></div>
+      <div class="get"><div class="badge green"><svg class="icon"><use href="#i-users"/></svg></div><h3>Weekly mentoring</h3><p>1-to-1 or group sessions with doctors</p></div>
+      <div class="get"><div class="badge orange"><svg class="icon"><use href="#i-clock"/></svg></div><h3>Time management</h3><p>Plan better, study smarter</p></div>
+      <div class="get"><div class="badge pink"><svg class="icon"><use href="#i-chat"/></svg></div><h3>Doubt-solving sessions</h3><p>Get answers, not just doubts</p></div>
+      <div class="get"><div class="badge blue"><svg class="icon"><use href="#i-pen"/></svg></div><h3>Exam-oriented prep</h3><p>Question practice and strategy</p></div>
+      <div class="get"><div class="badge violet"><svg class="icon"><use href="#i-chart"/></svg></div><h3>Mock-test analysis</h3><p>Detailed performance review</p></div>
+      <div class="get"><div class="badge green"><svg class="icon"><use href="#i-heart"/></svg></div><h3>Parent updates</h3><p>Stay informed, always</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="journey">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Step by step</span>
+      <h2>Your <em>NEET</em> Journey</h2>
+      <p>A clear path to your medical dream.</p>
+    </div>
+    <ol class="journey">
+      <li><h3>Assessment</h3><p>Know your current level and strengths.</p></li>
+      <li><h3>Goal Setting</h3><p>Set your target and milestones.</p></li>
+      <li><h3>Study Plan</h3><p>A plan built around you.</p></li>
+      <li><h3>Weekly Mentorship</h3><p>1-to-1 or group sessions.</p></li>
+      <li><h3>Test Analysis</h3><p>Performance review and insights.</p></li>
+      <li><h3>Revision</h3><p>Focused revision plan.</p></li>
+      <li><h3>NEET Preparation</h3><p>Final push to success.</p></li>
+      <li class="goal"><h3 class="hand">Your Dream MBBS!</h3></li>
+    </ol>
+    <div class="banner">
+      <img src="assets/neet/doctors.jpg" alt="Young doctors celebrating" loading="lazy" />
+      <div>
+        <h3>Guiding you to your dream MBBS</h3>
+        <p>Practice. Analyse. Improve. With a mentor beside you, every week counts.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- YOUR NEET JOURNEY -->
-<section class="journey-section">
-  <div class="journey-inner">
-    <h2>Your <em>NEET</em> Journey</h2>
-    <p class="journey-sub">A step-by-step path to your medical dream.</p>
-    <div class="journey-steps">
-      <div class="j-step">
-        <div class="j-step-top"><div class="j-circle">&#128203;</div><div class="j-arrow"></div></div>
-        <h3>Assessment</h3><p>Know your current level &amp; strengths.</p>
-      </div>
-      <div class="j-step">
-        <div class="j-step-top"><div class="j-circle">&#127919;</div><div class="j-arrow"></div></div>
-        <h3>Goal Setting</h3><p>Set your target &amp; milestones.</p>
-      </div>
-      <div class="j-step">
-        <div class="j-step-top"><div class="j-circle">&#128218;</div><div class="j-arrow"></div></div>
-        <h3>Study Plan</h3><p>Personalized study plan.</p>
-      </div>
-      <div class="j-step">
-        <div class="j-step-top"><div class="j-circle">&#128104;&#8205;&#9877;</div><div class="j-arrow"></div></div>
-        <h3>Weekly Mentorship</h3><p>1-to-1 / Group sessions.</p>
-      </div>
-      <div class="j-step">
-        <div class="j-step-top"><div class="j-circle">&#128201;</div><div class="j-arrow"></div></div>
-        <h3>Test Analysis</h3><p>Performance review &amp; insights.</p>
-      </div>
-      <div class="j-step">
-        <div class="j-step-top"><div class="j-circle">&#128260;</div><div class="j-arrow"></div></div>
-        <h3>Revision</h3><p>Focused revision plan.</p>
-      </div>
-      <div class="j-step">
-        <div class="j-step-top"><div class="j-circle">&#127891;</div><div class="j-arrow"></div></div>
-        <h3>NEET Preparation</h3><p>Final push to success.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PRICING -->
-<section class="pricing-section" id="plans">
-  <div class="pricing-inner">
-    <div class="section-center">
-      <p class="pricing-eyebrow">Simple, Transparent Pricing</p>
+<section class="section tinted" id="plans">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Simple, transparent pricing</span>
       <h2>Choose Your <em>Mentorship Plan</em></h2>
-      <p>No hidden fees. No long-term lock-in. Just real guidance that gets results.</p>
+      <p>No hidden fees. No long-term lock-in. Just real guidance.</p>
     </div>
-    <div class="pricing-grid">
-
-      <!-- MONTHLY -->
-      <div class="plan-card">
-        <div class="plan-header">
-          <p class="plan-tag">₹999</p>
-          <h3>Weekly Doubt Clearance Session</h3>
-          <div class="plan-price">
-            <span class="currency">₹</span><span class="amount">999</span>
-          </div>
-          <p class="plan-tagline">Get your doubts cleared every week by expert doctors.</p>
-        </div>
-        <ul class="plan-features">
-          <li><span class="check">✓</span>Monthly group discussions</li>
-          <li><span class="check">✓</span>Weekly progress analysis</li>
-          <li><span class="check">✓</span>Test planning &amp; strategy</li>
-          <li><span class="check">✓</span>Weekly doubt clearance session</li>
-          <li><span class="check">✓</span>Performance feedback reports</li>
-          <li><span class="check">✓</span>Study resource access</li>
+    <div class="plans">
+      <div class="plan">
+        <h3>Weekly Doubt Clearance Session</h3>
+        <p>Get your doubts cleared every week by expert doctors.</p>
+        <div class="price"><small>₹</small>1,499</div>
+        <ul>
+          <li><svg class="icon"><use href="#i-check"/></svg>Monthly group discussions</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Weekly progress analysis</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Test planning &amp; strategy</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Weekly doubt clearance session</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Performance feedback reports</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Study resource access</li>
         </ul>
-        <a class="plan-btn plan-btn-outline" href="https://wa.me/917905551271?text=Hi%2C%20I%20want%20to%20enroll%20in%20the%20Weekly%20Doubt%20Clearance%20Session%20%E2%82%B9999">Get Started &rarr;</a>
-        <p class="plan-note">Cancel anytime. No commitment.</p>
+        <a class="btn btn-outline" href="https://wa.me/917905551271?text=Hi%2C%20I%20want%20to%20enroll%20in%20the%20Weekly%20Doubt%20Clearance%20Session%20%E2%82%B91499">Get Started <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <p class="note">Cancel anytime. No commitment.</p>
       </div>
-
-      <!-- YEARLY PREMIUM — HIGHLIGHTED -->
-      <div class="plan-card plan-featured">
-        <div class="plan-badge">⭐ Most Popular</div>
-        <div class="plan-header">
-          <p class="plan-tag" style="color:#00d2ff;">₹4,999</p>
-          <h3>Weekly Meet</h3>
-          <div class="plan-price">
-            <span class="currency">₹</span><span class="amount">4,999</span>
-          </div>
-          <p class="plan-tagline" style="color:rgba(255,255,255,.75);">Full doctor-led weekly mentorship for serious NEET aspirants.</p>
-        </div>
-        <ul class="plan-features plan-features-dark">
-          <li><span class="check check-cyan">✓</span>1-on-1 personal discussions</li>
-          <li><span class="check check-cyan">✓</span>Daily personalised study plans</li>
-          <li><span class="check check-cyan">✓</span>Test planning &amp; mock analysis</li>
-          <li><span class="check check-cyan">✓</span>Motivational sessions with doctors</li>
-          <li><span class="check check-cyan">✓</span>On-call doubt clearance anytime</li>
-          <li><span class="check check-cyan">✓</span>Parent counselling sessions</li>
-          <li><span class="check check-cyan">✓</span>Weekly mentor meet</li>
-          <li><span class="check check-cyan">✓</span>Priority WhatsApp support</li>
+      <div class="plan featured">
+        <div class="ribbon-tag">★ Most Popular</div>
+        <h3>Weekly Meet</h3>
+        <p>Full doctor-led weekly mentorship for serious NEET aspirants.</p>
+        <div class="price"><small>₹</small>7,999</div>
+        <ul>
+          <li><svg class="icon"><use href="#i-check"/></svg>1-on-1 personal discussions</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Daily personalised study plans</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Test planning &amp; mock analysis</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Motivational sessions with doctors</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>On-call doubt clearance anytime</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Parent counselling sessions</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Weekly mentor meet</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Priority WhatsApp support</li>
         </ul>
-        <a class="plan-btn plan-btn-cyan" href="https://wa.me/917905551271?text=Hi%2C%20I%20want%20to%20enroll%20in%20the%20Weekly%20Meet%20Plan%20%E2%82%B94999">Enroll Now &rarr;</a>
-        <p class="plan-note" style="color:rgba(255,255,255,.45);">Most popular. Limited seats available.</p>
+        <a class="btn btn-primary" href="https://wa.me/917905551271?text=Hi%2C%20I%20want%20to%20enroll%20in%20the%20Weekly%20Meet%20Plan%20%E2%82%B97999">Enroll Now <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <p class="note">Limited seats available.</p>
       </div>
-
     </div>
-    <div class="pricing-guarantee">
-      <span>🛡️</span>
+    <div class="guarantee">
+      <svg class="icon"><use href="#i-shield"/></svg>
       <p><strong>Free first session, guaranteed.</strong> Try a counselling session at zero cost. If you don't find value, you owe us nothing.</p>
     </div>
   </div>
 </section>
 
-<!-- CTA + FAQ -->
-<section class="cta-faq" id="contact">
-  <div class="cta-faq-inner">
+<section class="section" id="contact">
+  <div class="wrap cta-faq">
     <div class="cta-box">
       <h2>Your NEET Journey Needs <em>More Than Just Books.</em></h2>
       <p>Get the right guidance from doctors who understand the medical journey. One session can change your entire preparation approach.</p>
-      <a class="btn-cyan" href="https://wa.me/917905551271">&#128197; Book Your Free Counselling Session &rarr;</a>
-      <div class="cta-stats">
-        <div class="cta-stat"><span>&#128101;</span><div><strong>5000+</strong><small>STUDENTS GUIDED</small></div></div>
-        <div class="cta-stat"><span>&#127891;</span><div><strong>100+</strong><small>EXPERT DOCTORS</small></div></div>
-        <div class="cta-stat"><span>&#128737;</span><div><strong>98%</strong><small>SATISFACTION RATE</small></div></div>
+      <a class="btn btn-primary" href="https://wa.me/917905551271">Book Free Counselling <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <div class="stats">
+        <div><strong>5000+</strong><span>Students guided</span></div>
+        <div><strong>100+</strong><span>Expert doctors</span></div>
+        <div><strong>98%</strong><span>Satisfaction rate</span></div>
       </div>
     </div>
-    <div class="faq-box">
+    <div class="faq">
       <h2>Frequently Asked Questions</h2>
-      <a class="faq-link" href="https://wa.me/917905551271">View All FAQs &rarr;</a>
-      <details class="faq-item">
+      <details open>
         <summary>How is the mentorship program different from regular coaching?</summary>
         <p>Unlike coaching classes that follow a fixed curriculum for all, our mentorship is 1-to-1 and fully personalized. A doctor-mentor works with you individually, understands your weak areas, and builds a strategy specifically for you.</p>
       </details>
-      <details class="faq-item">
+      <details>
         <summary>Can I choose my mentor?</summary>
         <p>Yes. After your free counselling session, you'll be matched with a mentor based on your subject needs and goals. You can also request a specific mentor if you have a preference.</p>
       </details>
-      <details class="faq-item">
+      <details>
         <summary>What is the duration of the program?</summary>
         <p>Programs range from 3 months to 12 months depending on your NEET timeline. We offer flexible plans for dropper students, Class 11 &amp; 12 students, and repeaters.</p>
       </details>
-      <details class="faq-item">
+      <details>
         <summary>Is there any trial session?</summary>
         <p>Yes — your first counselling session is completely free. It includes a diagnostic assessment and a personalized study roadmap at no cost.</p>
       </details>
-      <details class="faq-item">
+      <details>
         <summary>How do I track my progress?</summary>
         <p>You'll receive weekly performance reports, mock test analysis, and monthly review calls with your mentor to track improvement and adjust your plan.</p>
       </details>
-      <details class="faq-item">
+      <details>
         <summary>What if I miss a session?</summary>
         <p>All sessions are recorded and shared with you. Missed sessions can be rescheduled within the same week at no extra charge.</p>
       </details>
+      <a class="faq-link" href="https://wa.me/917905551271">Ask us anything on WhatsApp →</a>
     </div>
   </div>
 </section>
 
-<!-- FINAL CTA -->
-<section class="final-cta">
-  <div class="final-inner">
-    <div class="final-img">
-      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80" alt="Student studying for NEET" />
+<section class="final">
+  <div class="wrap split">
+    <div class="shot">
+      <img src="assets/neet/one-to-one.jpg" alt="One-to-one mentoring for NEET" loading="lazy" />
     </div>
-    <div class="final-content">
-      <h2>Your NEET Preparation.<br/><span class="s1">Smarter.</span> <span class="s2">Stronger.</span> Focused.</h2>
-      <p>Get personalized guidance, study strategy and expert mentorship to stay on track throughout your preparation. Join thousands of students who cracked NEET with EdusphereX.</p>
-      <div class="final-features">
-        <div class="final-feat"><div class="final-feat-ico" style="background:#00d2ff20;color:#00d2ff;">&#127919;</div>Personalized Study Strategy</div>
-        <div class="final-feat"><div class="final-feat-ico" style="background:#a78bfa20;color:#a78bfa;">&#128101;</div>Expert Mentorship &amp; Guidance</div>
-        <div class="final-feat"><div class="final-feat-ico" style="background:#34d39920;color:#34d399;">&#128202;</div>Doubt Support &amp; Progress Tracking</div>
+    <div>
+      <h2>Your NEET.<br /><em>Our Mission.</em></h2>
+      <p>Get personalized guidance, study strategy and expert mentorship to stay on track throughout your preparation.</p>
+      <div class="btn-row">
+        <a class="btn btn-white" href="https://wa.me/917905551271">Book a Free Mentorship Session <svg class="icon"><use href="#i-arrow"/></svg></a>
       </div>
-      <a class="btn-white" href="https://wa.me/917905551271">Book a Free Mentorship Session &rarr;</a>
-      <p class="final-note">Start with a 1:1 guidance session</p>
     </div>
   </div>
 </section>
 
-<footer class="neet-footer">
+<footer>
   <p>&copy; 2026 EdusphereX. All rights reserved. &nbsp;·&nbsp; <a href="index.html">Back to Main Site</a></p>
 </footer>
 
